@@ -1,0 +1,11 @@
+{"name": "2Friends.h3m", "bytes": 143551, "reason": "gzip_fail: Error -3 while decompressing data: inval"}
+{"name": "AtlanticRevolutions.h3m", "bytes": 3002190, "reason": "gzip_fail: Error -3 while decompressing data: inval"}
+{"name": "Battle_Royale.h3m", "bytes": 18545, "reason": "gzip_fail: CRC check failed 0xbb03f3a0 != 0x7a60dfc"}
+{"name": "Divided Loyalties 2.h3m", "bytes": 22300, "reason": "gzip_fail: CRC check failed 0x43312ab4 != 0x1f631a5"}
+{"name": "Divided_Loyalties_2_1030302736.h3m", "bytes": 22300, "reason": "gzip_fail: CRC check failed 0x43312ab4 != 0x1f631a5"}
+{"name": "Les 4 Elementes.h3m", "bytes": 71680, "reason": "gzip_fail: Not a gzipped file (b'\\x15/')"}
+{"name": "The legend of kryn.h3m", "bytes": 63549, "reason": "gzip_fail: Compressed file ended before the end-of-"}
+{"name": "Time laps(alies).h3m", "bytes": 49393, "reason": "gzip_fail: CRC check failed 0xa22b5215 != 0xd3bf3f7"}
+{"name": "circleofdeath.h3m", "bytes": 24904, "reason": "gzip_fail: Error -3 while decompressing data: inval"}
+{"name": "国王万岁.h3m", "bytes": 72062, "reason": "gzip_fail: Compressed file ended before the end-of-"}
+{"name": "黑暗的旅程.h3m", "bytes": 92831, "reason": "gzip_fail: Not a gzipped file (b'\\x0f')"}
