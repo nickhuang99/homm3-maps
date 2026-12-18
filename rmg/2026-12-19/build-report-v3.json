@@ -1,0 +1,1805 @@
+{
+ "source": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/prison-hero-v3/orig-rmg-8p-01.h3m",
+ "source_md5": "101ab133dd10028432cab31835bb2170",
+ "h3mtxt_md5": "4a77b5dc58bd9d33d338c6deff85716e",
+ "unit": "Archangel-equivalent = sum(creature AI)/8776 * H ; H = sqrt(1+0.05A)*(1+0.05D)",
+ "ai_values": {
+  "13": 8776,
+  "83": 8721,
+  "27": 8613,
+  "41": 7500,
+  "55": 7115,
+  "131": 6721,
+  "69": 4696,
+  "7": 1946,
+  "12": 445
+ },
+ "artifact_bonus": {
+  "36": [
+   "HelmOfHeavenlyEnlightenment",
+   {
+    "A": 6,
+    "D": 6
+   }
+  ],
+  "33": [
+   "CelestialNecklaceOfBliss",
+   {
+    "A": 3,
+    "D": 3
+   }
+  ],
+  "35": [
+   "SwordOfJudgement",
+   {
+    "A": 5,
+    "D": 5
+   }
+  ],
+  "34": [
+   "LionsShieldOfCourage",
+   {
+    "A": 4,
+    "D": 4
+   }
+  ],
+  "32": [
+   "SandalsOfTheSaint",
+   {
+    "A": 2,
+    "D": 2
+   }
+  ],
+  "31": [
+   "ArmorOfWonder",
+   {
+    "A": 1,
+    "D": 1
+   }
+  ],
+  "129": [
+   "AngelicAlliance",
+   {
+    "A": 21,
+    "D": 21
+   }
+  ],
+  "130": [
+   "CloakOfTheUndeadKing",
+   {
+    "A": 0,
+    "D": 0
+   }
+  ],
+  "94": [
+   "RingOfVitality",
+   {
+    "A": 0,
+    "D": 0
+   }
+  ],
+  "95": [
+   "RingOfLife",
+   {
+    "A": 0,
+    "D": 0
+   }
+  ],
+  "98": [
+   "BootsOfSpeed",
+   {
+    "A": 0,
+    "D": 0
+   }
+  ],
+  "59": [
+   "BootsOfPolarity",
+   {
+    "A": 0,
+    "D": 0
+   }
+  ],
+  "138": [
+   "WizardsWell",
+   {
+    "A": 0,
+    "D": 0
+   }
+  ],
+  "139": [
+   "RingOfTheMagi",
+   {
+    "A": 0,
+    "D": 0
+   }
+  ],
+  "140": [
+   "Cornucopia",
+   {
+    "A": 0,
+    "D": 0
+   }
+  ]
+ },
+ "plans": [
+  {
+   "key": "v3-A",
+   "file": "prison-hero-v3-A-balanced.h3m",
+   "h3m_path": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/prison-hero-v3/prison-hero-v3-A-balanced.h3m",
+   "md5": "5d15ab6af519d8a46c97f30df74506b0",
+   "bytes": 28682,
+   "title": "PRISON HERO v3 A - Balanced Paths (8P RMG)",
+   "per_prison": [
+    {
+     "object_index": 1222,
+     "coord": {
+      "x": 41,
+      "y": 59,
+      "z": 0
+     },
+     "route": "L-high-level",
+     "hero_type": 58,
+     "hero_name": "Axsis",
+     "hero_class": "Heretic",
+     "name": "The High Master Axsis",
+     "experience": 3000000,
+     "level": null,
+     "primary_skills": {
+      "attack": 30,
+      "defense": 30,
+      "spell_power": 30,
+      "knowledge": 30
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 17,
+       "level": 3
+      },
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 2,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       30
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 118.6,
+     "effective_A": 30,
+     "effective_D": 30
+    },
+    {
+     "object_index": 1233,
+     "coord": {
+      "x": 63,
+      "y": 66,
+      "z": 0
+     },
+     "route": "R-artifacts",
+     "hero_type": 125,
+     "hero_name": "Styg",
+     "hero_class": "Witch",
+     "name": "The Relic Bearer Styg",
+     "experience": 14700,
+     "level": null,
+     "primary_skills": {
+      "attack": 10,
+      "defense": 10,
+      "spell_power": 10,
+      "knowledge": 10
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 15,
+       "level": 3
+      },
+      {
+       "type": 8,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       29
+      ]
+     ],
+     "has_artifacts": true,
+     "artifacts": {
+      "equipped": {
+       "head": 36,
+       "shoulders": 130,
+       "neck": 33,
+       "right_hand": 35,
+       "left_hand": 34,
+       "torso": 31,
+       "right_ring": 94,
+       "left_ring": 95,
+       "feet": 32,
+       "misc1": -1,
+       "misc2": -1,
+       "misc3": -1,
+       "misc4": -1,
+       "war_machine1": -1,
+       "war_machine2": -1,
+       "war_machine3": -1,
+       "war_machine4": -1,
+       "spellbook": 0,
+       "misc5": -1
+      },
+      "backpack": [
+       98,
+       59,
+       138,
+       139,
+       140
+      ]
+     },
+     "equiv_archangel": 118.1,
+     "effective_A": 31,
+     "effective_D": 31
+    },
+    {
+     "object_index": 1257,
+     "coord": {
+      "x": 46,
+      "y": 30,
+      "z": 0
+     },
+     "route": "T-troops",
+     "hero_type": 138,
+     "hero_name": "Ciele",
+     "hero_class": "Elementalist",
+     "name": "The Horde Commander Ciele",
+     "experience": 5000,
+     "level": null,
+     "primary_skills": {
+      "attack": 5,
+      "defense": 5,
+      "spell_power": 5,
+      "knowledge": 5
+     },
+     "secondary_skills": [
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 23,
+       "level": 3
+      },
+      {
+       "type": 16,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       12,
+       1200
+      ],
+      [
+       7,
+       105
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 117.6,
+     "effective_A": 5,
+     "effective_D": 5
+    },
+    {
+     "object_index": 1548,
+     "coord": {
+      "x": 44,
+      "y": 57,
+      "z": 1
+     },
+     "route": "L-high-level",
+     "hero_type": 63,
+     "hero_name": "Xarfax",
+     "hero_class": "Heretic",
+     "name": "The High Master Xarfax",
+     "experience": 3000000,
+     "level": null,
+     "primary_skills": {
+      "attack": 30,
+      "defense": 30,
+      "spell_power": 30,
+      "knowledge": 30
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 17,
+       "level": 3
+      },
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 2,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       30
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 118.6,
+     "effective_A": 30,
+     "effective_D": 30
+    },
+    {
+     "object_index": 1608,
+     "coord": {
+      "x": 43,
+      "y": 25,
+      "z": 1
+     },
+     "route": "R-artifacts",
+     "hero_type": 7,
+     "hero_name": "Tyris",
+     "hero_class": "Knight",
+     "name": "The Relic Bearer Tyris",
+     "experience": 14700,
+     "level": null,
+     "primary_skills": {
+      "attack": 10,
+      "defense": 10,
+      "spell_power": 10,
+      "knowledge": 10
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 15,
+       "level": 3
+      },
+      {
+       "type": 8,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       29
+      ]
+     ],
+     "has_artifacts": true,
+     "artifacts": {
+      "equipped": {
+       "head": 36,
+       "shoulders": 130,
+       "neck": 33,
+       "right_hand": 35,
+       "left_hand": 34,
+       "torso": 31,
+       "right_ring": 94,
+       "left_ring": 95,
+       "feet": 32,
+       "misc1": -1,
+       "misc2": -1,
+       "misc3": -1,
+       "misc4": -1,
+       "war_machine1": -1,
+       "war_machine2": -1,
+       "war_machine3": -1,
+       "war_machine4": -1,
+       "spellbook": 0,
+       "misc5": -1
+      },
+      "backpack": [
+       98,
+       59,
+       138,
+       139,
+       140
+      ]
+     },
+     "equiv_archangel": 118.1,
+     "effective_A": 31,
+     "effective_D": 31
+    },
+    {
+     "object_index": 1695,
+     "coord": {
+      "x": 17,
+      "y": 8,
+      "z": 1
+     },
+     "route": "T-troops",
+     "hero_type": 24,
+     "hero_name": "Coronius",
+     "hero_class": "Druid",
+     "name": "The Horde Commander Coronius",
+     "experience": 5000,
+     "level": null,
+     "primary_skills": {
+      "attack": 5,
+      "defense": 5,
+      "spell_power": 5,
+      "knowledge": 5
+     },
+     "secondary_skills": [
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 23,
+       "level": 3
+      },
+      {
+       "type": 16,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       12,
+       1200
+      ],
+      [
+       7,
+       105
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 117.6,
+     "effective_A": 5,
+     "effective_D": 5
+    },
+    {
+     "object_index": 1699,
+     "coord": {
+      "x": 28,
+      "y": 6,
+      "z": 1
+     },
+     "route": "L-high-level",
+     "hero_type": 47,
+     "hero_name": "Aine",
+     "hero_class": "Wizard",
+     "name": "The High Master Aine",
+     "experience": 3000000,
+     "level": null,
+     "primary_skills": {
+      "attack": 30,
+      "defense": 30,
+      "spell_power": 30,
+      "knowledge": 30
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 17,
+       "level": 3
+      },
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 2,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       30
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 118.6,
+     "effective_A": 30,
+     "effective_D": 30
+    },
+    {
+     "object_index": 1751,
+     "coord": {
+      "x": 30,
+      "y": 34,
+      "z": 1
+     },
+     "route": "R-artifacts",
+     "hero_type": 80,
+     "hero_name": "Lorelei",
+     "hero_class": "Overlord",
+     "name": "The Relic Bearer Lorelei",
+     "experience": 14700,
+     "level": null,
+     "primary_skills": {
+      "attack": 10,
+      "defense": 10,
+      "spell_power": 10,
+      "knowledge": 10
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 15,
+       "level": 3
+      },
+      {
+       "type": 8,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       29
+      ]
+     ],
+     "has_artifacts": true,
+     "artifacts": {
+      "equipped": {
+       "head": 36,
+       "shoulders": 130,
+       "neck": 33,
+       "right_hand": 35,
+       "left_hand": 34,
+       "torso": 31,
+       "right_ring": 94,
+       "left_ring": 95,
+       "feet": 32,
+       "misc1": -1,
+       "misc2": -1,
+       "misc3": -1,
+       "misc4": -1,
+       "war_machine1": -1,
+       "war_machine2": -1,
+       "war_machine3": -1,
+       "war_machine4": -1,
+       "spellbook": 0,
+       "misc5": -1
+      },
+      "backpack": [
+       98,
+       59,
+       138,
+       139,
+       140
+      ]
+     },
+     "equiv_archangel": 118.1,
+     "effective_A": 31,
+     "effective_D": 31
+    }
+   ],
+   "checks": {
+    "all_fields": true,
+    "only_target_objects_changed": true,
+    "changed_objects": [
+     1222,
+     1233,
+     1257,
+     1548,
+     1608,
+     1695,
+     1699,
+     1751
+    ],
+    "roundtrip_payload_identical": true
+   }
+  },
+  {
+   "key": "v3-B",
+   "file": "prison-hero-v3-B-balanced.h3m",
+   "h3m_path": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/prison-hero-v3/prison-hero-v3-B-balanced.h3m",
+   "md5": "2e59e27304193b239b27f2ed7def695b",
+   "bytes": 28685,
+   "title": "PRISON HERO v3 B - Balanced Paths (8P RMG)",
+   "per_prison": [
+    {
+     "object_index": 1222,
+     "coord": {
+      "x": 41,
+      "y": 59,
+      "z": 0
+     },
+     "route": "T-troops",
+     "hero_type": 58,
+     "hero_name": "Axsis",
+     "hero_class": "Heretic",
+     "name": "The Horde Commander Axsis",
+     "experience": 5000,
+     "level": null,
+     "primary_skills": {
+      "attack": 5,
+      "defense": 5,
+      "spell_power": 5,
+      "knowledge": 5
+     },
+     "secondary_skills": [
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 23,
+       "level": 3
+      },
+      {
+       "type": 16,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       12,
+       1200
+      ],
+      [
+       7,
+       105
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 117.6,
+     "effective_A": 5,
+     "effective_D": 5
+    },
+    {
+     "object_index": 1233,
+     "coord": {
+      "x": 63,
+      "y": 66,
+      "z": 0
+     },
+     "route": "L-high-level",
+     "hero_type": 125,
+     "hero_name": "Styg",
+     "hero_class": "Witch",
+     "name": "The High Master Styg",
+     "experience": 3000000,
+     "level": null,
+     "primary_skills": {
+      "attack": 30,
+      "defense": 30,
+      "spell_power": 30,
+      "knowledge": 30
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 17,
+       "level": 3
+      },
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 2,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       30
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 118.6,
+     "effective_A": 30,
+     "effective_D": 30
+    },
+    {
+     "object_index": 1257,
+     "coord": {
+      "x": 46,
+      "y": 30,
+      "z": 0
+     },
+     "route": "R-artifacts",
+     "hero_type": 138,
+     "hero_name": "Ciele",
+     "hero_class": "Elementalist",
+     "name": "The Relic Bearer Ciele",
+     "experience": 14700,
+     "level": null,
+     "primary_skills": {
+      "attack": 10,
+      "defense": 10,
+      "spell_power": 10,
+      "knowledge": 10
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 15,
+       "level": 3
+      },
+      {
+       "type": 8,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       29
+      ]
+     ],
+     "has_artifacts": true,
+     "artifacts": {
+      "equipped": {
+       "head": 36,
+       "shoulders": 130,
+       "neck": 33,
+       "right_hand": 35,
+       "left_hand": 34,
+       "torso": 31,
+       "right_ring": 94,
+       "left_ring": 95,
+       "feet": 32,
+       "misc1": -1,
+       "misc2": -1,
+       "misc3": -1,
+       "misc4": -1,
+       "war_machine1": -1,
+       "war_machine2": -1,
+       "war_machine3": -1,
+       "war_machine4": -1,
+       "spellbook": 0,
+       "misc5": -1
+      },
+      "backpack": [
+       98,
+       59,
+       138,
+       139,
+       140
+      ]
+     },
+     "equiv_archangel": 118.1,
+     "effective_A": 31,
+     "effective_D": 31
+    },
+    {
+     "object_index": 1548,
+     "coord": {
+      "x": 44,
+      "y": 57,
+      "z": 1
+     },
+     "route": "T-troops",
+     "hero_type": 63,
+     "hero_name": "Xarfax",
+     "hero_class": "Heretic",
+     "name": "The Horde Commander Xarfax",
+     "experience": 5000,
+     "level": null,
+     "primary_skills": {
+      "attack": 5,
+      "defense": 5,
+      "spell_power": 5,
+      "knowledge": 5
+     },
+     "secondary_skills": [
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 23,
+       "level": 3
+      },
+      {
+       "type": 16,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       12,
+       1200
+      ],
+      [
+       7,
+       105
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 117.6,
+     "effective_A": 5,
+     "effective_D": 5
+    },
+    {
+     "object_index": 1608,
+     "coord": {
+      "x": 43,
+      "y": 25,
+      "z": 1
+     },
+     "route": "L-high-level",
+     "hero_type": 7,
+     "hero_name": "Tyris",
+     "hero_class": "Knight",
+     "name": "The High Master Tyris",
+     "experience": 3000000,
+     "level": null,
+     "primary_skills": {
+      "attack": 30,
+      "defense": 30,
+      "spell_power": 30,
+      "knowledge": 30
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 17,
+       "level": 3
+      },
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 2,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       30
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 118.6,
+     "effective_A": 30,
+     "effective_D": 30
+    },
+    {
+     "object_index": 1695,
+     "coord": {
+      "x": 17,
+      "y": 8,
+      "z": 1
+     },
+     "route": "R-artifacts",
+     "hero_type": 24,
+     "hero_name": "Coronius",
+     "hero_class": "Druid",
+     "name": "The Relic Bearer Coronius",
+     "experience": 14700,
+     "level": null,
+     "primary_skills": {
+      "attack": 10,
+      "defense": 10,
+      "spell_power": 10,
+      "knowledge": 10
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 15,
+       "level": 3
+      },
+      {
+       "type": 8,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       29
+      ]
+     ],
+     "has_artifacts": true,
+     "artifacts": {
+      "equipped": {
+       "head": 36,
+       "shoulders": 130,
+       "neck": 33,
+       "right_hand": 35,
+       "left_hand": 34,
+       "torso": 31,
+       "right_ring": 94,
+       "left_ring": 95,
+       "feet": 32,
+       "misc1": -1,
+       "misc2": -1,
+       "misc3": -1,
+       "misc4": -1,
+       "war_machine1": -1,
+       "war_machine2": -1,
+       "war_machine3": -1,
+       "war_machine4": -1,
+       "spellbook": 0,
+       "misc5": -1
+      },
+      "backpack": [
+       98,
+       59,
+       138,
+       139,
+       140
+      ]
+     },
+     "equiv_archangel": 118.1,
+     "effective_A": 31,
+     "effective_D": 31
+    },
+    {
+     "object_index": 1699,
+     "coord": {
+      "x": 28,
+      "y": 6,
+      "z": 1
+     },
+     "route": "T-troops",
+     "hero_type": 47,
+     "hero_name": "Aine",
+     "hero_class": "Wizard",
+     "name": "The Horde Commander Aine",
+     "experience": 5000,
+     "level": null,
+     "primary_skills": {
+      "attack": 5,
+      "defense": 5,
+      "spell_power": 5,
+      "knowledge": 5
+     },
+     "secondary_skills": [
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 23,
+       "level": 3
+      },
+      {
+       "type": 16,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       12,
+       1200
+      ],
+      [
+       7,
+       105
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 117.6,
+     "effective_A": 5,
+     "effective_D": 5
+    },
+    {
+     "object_index": 1751,
+     "coord": {
+      "x": 30,
+      "y": 34,
+      "z": 1
+     },
+     "route": "L-high-level",
+     "hero_type": 80,
+     "hero_name": "Lorelei",
+     "hero_class": "Overlord",
+     "name": "The High Master Lorelei",
+     "experience": 3000000,
+     "level": null,
+     "primary_skills": {
+      "attack": 30,
+      "defense": 30,
+      "spell_power": 30,
+      "knowledge": 30
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 17,
+       "level": 3
+      },
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 2,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       30
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 118.6,
+     "effective_A": 30,
+     "effective_D": 30
+    }
+   ],
+   "checks": {
+    "all_fields": true,
+    "only_target_objects_changed": true,
+    "changed_objects": [
+     1222,
+     1233,
+     1257,
+     1548,
+     1608,
+     1695,
+     1699,
+     1751
+    ],
+    "roundtrip_payload_identical": true
+   }
+  },
+  {
+   "key": "v3-C",
+   "file": "prison-hero-v3-C-balanced.h3m",
+   "h3m_path": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/prison-hero-v3/prison-hero-v3-C-balanced.h3m",
+   "md5": "b7a15dc3170d28e6067bac10d590bf13",
+   "bytes": 28682,
+   "title": "PRISON HERO v3 C - Balanced Paths (8P RMG)",
+   "per_prison": [
+    {
+     "object_index": 1222,
+     "coord": {
+      "x": 41,
+      "y": 59,
+      "z": 0
+     },
+     "route": "R-artifacts",
+     "hero_type": 58,
+     "hero_name": "Axsis",
+     "hero_class": "Heretic",
+     "name": "The Relic Bearer Axsis",
+     "experience": 14700,
+     "level": null,
+     "primary_skills": {
+      "attack": 10,
+      "defense": 10,
+      "spell_power": 10,
+      "knowledge": 10
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 15,
+       "level": 3
+      },
+      {
+       "type": 8,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       29
+      ]
+     ],
+     "has_artifacts": true,
+     "artifacts": {
+      "equipped": {
+       "head": 36,
+       "shoulders": 130,
+       "neck": 33,
+       "right_hand": 35,
+       "left_hand": 34,
+       "torso": 31,
+       "right_ring": 94,
+       "left_ring": 95,
+       "feet": 32,
+       "misc1": -1,
+       "misc2": -1,
+       "misc3": -1,
+       "misc4": -1,
+       "war_machine1": -1,
+       "war_machine2": -1,
+       "war_machine3": -1,
+       "war_machine4": -1,
+       "spellbook": 0,
+       "misc5": -1
+      },
+      "backpack": [
+       98,
+       59,
+       138,
+       139,
+       140
+      ]
+     },
+     "equiv_archangel": 118.1,
+     "effective_A": 31,
+     "effective_D": 31
+    },
+    {
+     "object_index": 1233,
+     "coord": {
+      "x": 63,
+      "y": 66,
+      "z": 0
+     },
+     "route": "T-troops",
+     "hero_type": 125,
+     "hero_name": "Styg",
+     "hero_class": "Witch",
+     "name": "The Horde Commander Styg",
+     "experience": 5000,
+     "level": null,
+     "primary_skills": {
+      "attack": 5,
+      "defense": 5,
+      "spell_power": 5,
+      "knowledge": 5
+     },
+     "secondary_skills": [
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 23,
+       "level": 3
+      },
+      {
+       "type": 16,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       12,
+       1200
+      ],
+      [
+       7,
+       105
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 117.6,
+     "effective_A": 5,
+     "effective_D": 5
+    },
+    {
+     "object_index": 1257,
+     "coord": {
+      "x": 46,
+      "y": 30,
+      "z": 0
+     },
+     "route": "L-high-level",
+     "hero_type": 138,
+     "hero_name": "Ciele",
+     "hero_class": "Elementalist",
+     "name": "The High Master Ciele",
+     "experience": 3000000,
+     "level": null,
+     "primary_skills": {
+      "attack": 30,
+      "defense": 30,
+      "spell_power": 30,
+      "knowledge": 30
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 17,
+       "level": 3
+      },
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 2,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       30
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 118.6,
+     "effective_A": 30,
+     "effective_D": 30
+    },
+    {
+     "object_index": 1548,
+     "coord": {
+      "x": 44,
+      "y": 57,
+      "z": 1
+     },
+     "route": "R-artifacts",
+     "hero_type": 63,
+     "hero_name": "Xarfax",
+     "hero_class": "Heretic",
+     "name": "The Relic Bearer Xarfax",
+     "experience": 14700,
+     "level": null,
+     "primary_skills": {
+      "attack": 10,
+      "defense": 10,
+      "spell_power": 10,
+      "knowledge": 10
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 15,
+       "level": 3
+      },
+      {
+       "type": 8,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       29
+      ]
+     ],
+     "has_artifacts": true,
+     "artifacts": {
+      "equipped": {
+       "head": 36,
+       "shoulders": 130,
+       "neck": 33,
+       "right_hand": 35,
+       "left_hand": 34,
+       "torso": 31,
+       "right_ring": 94,
+       "left_ring": 95,
+       "feet": 32,
+       "misc1": -1,
+       "misc2": -1,
+       "misc3": -1,
+       "misc4": -1,
+       "war_machine1": -1,
+       "war_machine2": -1,
+       "war_machine3": -1,
+       "war_machine4": -1,
+       "spellbook": 0,
+       "misc5": -1
+      },
+      "backpack": [
+       98,
+       59,
+       138,
+       139,
+       140
+      ]
+     },
+     "equiv_archangel": 118.1,
+     "effective_A": 31,
+     "effective_D": 31
+    },
+    {
+     "object_index": 1608,
+     "coord": {
+      "x": 43,
+      "y": 25,
+      "z": 1
+     },
+     "route": "T-troops",
+     "hero_type": 7,
+     "hero_name": "Tyris",
+     "hero_class": "Knight",
+     "name": "The Horde Commander Tyris",
+     "experience": 5000,
+     "level": null,
+     "primary_skills": {
+      "attack": 5,
+      "defense": 5,
+      "spell_power": 5,
+      "knowledge": 5
+     },
+     "secondary_skills": [
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 23,
+       "level": 3
+      },
+      {
+       "type": 16,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       12,
+       1200
+      ],
+      [
+       7,
+       105
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 117.6,
+     "effective_A": 5,
+     "effective_D": 5
+    },
+    {
+     "object_index": 1695,
+     "coord": {
+      "x": 17,
+      "y": 8,
+      "z": 1
+     },
+     "route": "L-high-level",
+     "hero_type": 24,
+     "hero_name": "Coronius",
+     "hero_class": "Druid",
+     "name": "The High Master Coronius",
+     "experience": 3000000,
+     "level": null,
+     "primary_skills": {
+      "attack": 30,
+      "defense": 30,
+      "spell_power": 30,
+      "knowledge": 30
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 17,
+       "level": 3
+      },
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 2,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       30
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 118.6,
+     "effective_A": 30,
+     "effective_D": 30
+    },
+    {
+     "object_index": 1699,
+     "coord": {
+      "x": 28,
+      "y": 6,
+      "z": 1
+     },
+     "route": "R-artifacts",
+     "hero_type": 47,
+     "hero_name": "Aine",
+     "hero_class": "Wizard",
+     "name": "The Relic Bearer Aine",
+     "experience": 14700,
+     "level": null,
+     "primary_skills": {
+      "attack": 10,
+      "defense": 10,
+      "spell_power": 10,
+      "knowledge": 10
+     },
+     "secondary_skills": [
+      {
+       "type": 7,
+       "level": 3
+      },
+      {
+       "type": 15,
+       "level": 3
+      },
+      {
+       "type": 8,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       13,
+       29
+      ]
+     ],
+     "has_artifacts": true,
+     "artifacts": {
+      "equipped": {
+       "head": 36,
+       "shoulders": 130,
+       "neck": 33,
+       "right_hand": 35,
+       "left_hand": 34,
+       "torso": 31,
+       "right_ring": 94,
+       "left_ring": 95,
+       "feet": 32,
+       "misc1": -1,
+       "misc2": -1,
+       "misc3": -1,
+       "misc4": -1,
+       "war_machine1": -1,
+       "war_machine2": -1,
+       "war_machine3": -1,
+       "war_machine4": -1,
+       "spellbook": 0,
+       "misc5": -1
+      },
+      "backpack": [
+       98,
+       59,
+       138,
+       139,
+       140
+      ]
+     },
+     "equiv_archangel": 118.1,
+     "effective_A": 31,
+     "effective_D": 31
+    },
+    {
+     "object_index": 1751,
+     "coord": {
+      "x": 30,
+      "y": 34,
+      "z": 1
+     },
+     "route": "T-troops",
+     "hero_type": 80,
+     "hero_name": "Lorelei",
+     "hero_class": "Overlord",
+     "name": "The Horde Commander Lorelei",
+     "experience": 5000,
+     "level": null,
+     "primary_skills": {
+      "attack": 5,
+      "defense": 5,
+      "spell_power": 5,
+      "knowledge": 5
+     },
+     "secondary_skills": [
+      {
+       "type": 22,
+       "level": 3
+      },
+      {
+       "type": 23,
+       "level": 3
+      },
+      {
+       "type": 16,
+       "level": 3
+      }
+     ],
+     "creatures": [
+      [
+       12,
+       1200
+      ],
+      [
+       7,
+       105
+      ]
+     ],
+     "has_artifacts": false,
+     "artifacts": null,
+     "equiv_archangel": 117.6,
+     "effective_A": 5,
+     "effective_D": 5
+    }
+   ],
+   "checks": {
+    "all_fields": true,
+    "only_target_objects_changed": true,
+    "changed_objects": [
+     1222,
+     1233,
+     1257,
+     1548,
+     1608,
+     1695,
+     1699,
+     1751
+    ],
+    "roundtrip_payload_identical": true
+   }
+  }
+ ],
+ "gradient": {
+  "file": "prison-hero-v3-gradient.h3m",
+  "h3m_path": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/prison-hero-v3/prison-hero-v3-gradient.h3m",
+  "md5": "29d3065ace2fa74f63c93eecfa1f8230",
+  "bytes": 28599,
+  "title": "PRISON HERO v3 GRADIENT - 50/100/200/400 (8P RMG)",
+  "per_prison": [
+   {
+    "object_index": 1222,
+    "coord": {
+     "x": 41,
+     "y": 59,
+     "z": 0
+    },
+    "tier": "50-L",
+    "name": "Gradient 50 - Level Master Axsis",
+    "experience": 3000000,
+    "primary_skills": {
+     "attack": 30,
+     "defense": 30,
+     "spell_power": 30,
+     "knowledge": 30
+    },
+    "creatures": [
+     [
+      13,
+      13
+     ]
+    ],
+    "has_artifacts": false,
+    "artifacts": null,
+    "equiv_archangel": 51.4,
+    "effective_A": 30,
+    "effective_D": 30,
+    "hero_name": "Axsis",
+    "hero_class": "Heretic",
+    "hero_type": 58
+   },
+   {
+    "object_index": 1233,
+    "coord": {
+     "x": 63,
+     "y": 66,
+     "z": 0
+    },
+    "tier": "100-R",
+    "name": "Gradient 100 - Relic Bearer Styg",
+    "experience": 14700,
+    "primary_skills": {
+     "attack": 10,
+     "defense": 10,
+     "spell_power": 10,
+     "knowledge": 10
+    },
+    "creatures": [
+     [
+      13,
+      25
+     ]
+    ],
+    "has_artifacts": true,
+    "artifacts": {
+     "equipped": {
+      "head": 36,
+      "shoulders": 130,
+      "neck": 33,
+      "right_hand": 35,
+      "left_hand": 34,
+      "torso": 31,
+      "right_ring": 94,
+      "left_ring": 95,
+      "feet": 32,
+      "misc1": -1,
+      "misc2": -1,
+      "misc3": -1,
+      "misc4": -1,
+      "war_machine1": -1,
+      "war_machine2": -1,
+      "war_machine3": -1,
+      "war_machine4": -1,
+      "spellbook": 0,
+      "misc5": -1
+     },
+     "backpack": [
+      98,
+      59,
+      138,
+      139,
+      140
+     ]
+    },
+    "equiv_archangel": 101.8,
+    "effective_A": 31,
+    "effective_D": 31,
+    "hero_name": "Styg",
+    "hero_class": "Witch",
+    "hero_type": 125
+   },
+   {
+    "object_index": 1257,
+    "coord": {
+     "x": 46,
+     "y": 30,
+     "z": 0
+    },
+    "tier": "200-T",
+    "name": "Gradient 200 - Horde Commander Ciele",
+    "experience": 5000,
+    "primary_skills": {
+     "attack": 5,
+     "defense": 5,
+     "spell_power": 5,
+     "knowledge": 5
+    },
+    "creatures": [
+     [
+      12,
+      2000
+     ],
+     [
+      7,
+      186
+     ]
+    ],
+    "has_artifacts": false,
+    "artifacts": null,
+    "equiv_archangel": 199.4,
+    "effective_A": 5,
+    "effective_D": 5,
+    "hero_name": "Ciele",
+    "hero_class": "Elementalist",
+    "hero_type": 138
+   },
+   {
+    "object_index": 1548,
+    "coord": {
+     "x": 44,
+     "y": 57,
+     "z": 1
+    },
+    "tier": "400-M",
+    "name": "Gradient 400 - Warlord Xarfax",
+    "experience": 3000000,
+    "primary_skills": {
+     "attack": 30,
+     "defense": 30,
+     "spell_power": 30,
+     "knowledge": 30
+    },
+    "creatures": [
+     [
+      13,
+      60
+     ]
+    ],
+    "has_artifacts": true,
+    "artifacts": {
+     "equipped": {
+      "head": 36,
+      "shoulders": -1,
+      "neck": 33,
+      "right_hand": 35,
+      "left_hand": 34,
+      "torso": 31,
+      "right_ring": -1,
+      "left_ring": -1,
+      "feet": 32,
+      "misc1": -1,
+      "misc2": -1,
+      "misc3": -1,
+      "misc4": -1,
+      "war_machine1": -1,
+      "war_machine2": -1,
+      "war_machine3": -1,
+      "war_machine4": -1,
+      "spellbook": 0,
+      "misc5": -1
+     },
+     "backpack": [
+      98,
+      59
+     ]
+    },
+    "equiv_archangel": 401.3,
+    "effective_A": 51,
+    "effective_D": 51,
+    "hero_name": "Xarfax",
+    "hero_class": "Heretic",
+    "hero_type": 63
+   }
+  ],
+  "checks": {
+   "all_fields": true,
+   "only_target_objects_changed": true,
+   "changed_objects": [
+    1222,
+    1233,
+    1257,
+    1548
+   ],
+   "roundtrip_payload_identical": true
+  }
+ },
+ "source_unchanged": true
+}
