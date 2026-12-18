@@ -1,0 +1,373 @@
+{
+ "source": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/prison-hero/orig-rmg-8p-01.h3m",
+ "source_md5": "101ab133dd10028432cab31835bb2170",
+ "h3mtxt_md5": "4a77b5dc58bd9d33d338c6deff85716e",
+ "target_coord": {
+  "x": 46,
+  "y": 30,
+  "z": 0
+ },
+ "target_object_index": 1257,
+ "before_properties": {
+  "absod_id": 467,
+  "owner": 255,
+  "type": 138,
+  "experience": 5000,
+  "formation": 0,
+  "patrol_radius": -1,
+  "gender": 255,
+  "unknown": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "variants": [
+  {
+   "key": "A",
+   "file": "prison-hero-A-super-troops.h3m",
+   "h3m_path": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/prison-hero/prison-hero-A-super-troops.h3m",
+   "md5": "485f841616d5b7fd588ffe0e7a21a4e6",
+   "bytes": 28358,
+   "title": "PRISON HERO A - Super Troops (8P RMG)",
+   "checks": {
+    "name": true,
+    "experience": true,
+    "primary_skills": true,
+    "secondary_skills": true,
+    "creatures": true,
+    "biography": true,
+    "coords_unchanged": true,
+    "template_idx_unchanged": true,
+    "basic_info_name": true,
+    "only_target_object_changed": true,
+    "roundtrip_payload_identical": true
+   },
+   "all_ok": true,
+   "after_properties": {
+    "name": "The Archangel Warlord",
+    "experience": 200000,
+    "primary_skills": {
+     "attack": 30,
+     "defense": 30,
+     "spell_power": 30,
+     "knowledge": 30
+    },
+    "secondary_skills": [
+     {
+      "type": 7,
+      "level": 3
+     },
+     {
+      "type": 17,
+      "level": 3
+     },
+     {
+      "type": 15,
+      "level": 3
+     },
+     {
+      "type": 16,
+      "level": 3
+     },
+     {
+      "type": 14,
+      "level": 3
+     },
+     {
+      "type": 22,
+      "level": 3
+     },
+     {
+      "type": 23,
+      "level": 3
+     },
+     {
+      "type": 2,
+      "level": 3
+     }
+    ],
+    "creatures": [
+     {
+      "type": 13,
+      "quantity": 1000
+     },
+     {
+      "type": 83,
+      "quantity": 1000
+     },
+     {
+      "type": 27,
+      "quantity": 1000
+     },
+     {
+      "type": 41,
+      "quantity": 1000
+     },
+     {
+      "type": 55,
+      "quantity": 1000
+     },
+     {
+      "type": 131,
+      "quantity": 1000
+     },
+     {
+      "type": 69,
+      "quantity": 1000
+     }
+    ],
+    "artifacts": null,
+    "biography": "Release me for victory. Variant A: Super Troops."
+   }
+  },
+  {
+   "key": "B",
+   "file": "prison-hero-B-super-level.h3m",
+   "h3m_path": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/prison-hero/prison-hero-B-super-level.h3m",
+   "md5": "6db08434a047b2a9c28e4d229974b8e9",
+   "bytes": 28337,
+   "title": "PRISON HERO B - Super Level (8P RMG)",
+   "checks": {
+    "name": true,
+    "experience": true,
+    "primary_skills": true,
+    "secondary_skills": true,
+    "creatures": true,
+    "biography": true,
+    "coords_unchanged": true,
+    "template_idx_unchanged": true,
+    "basic_info_name": true,
+    "only_target_object_changed": true,
+    "roundtrip_payload_identical": true
+   },
+   "all_ok": true,
+   "after_properties": {
+    "name": "The Ancient Warlord",
+    "experience": 1500000,
+    "primary_skills": {
+     "attack": 30,
+     "defense": 30,
+     "spell_power": 30,
+     "knowledge": 30
+    },
+    "secondary_skills": [
+     {
+      "type": 7,
+      "level": 3
+     },
+     {
+      "type": 17,
+      "level": 3
+     },
+     {
+      "type": 15,
+      "level": 3
+     },
+     {
+      "type": 16,
+      "level": 3
+     },
+     {
+      "type": 14,
+      "level": 3
+     },
+     {
+      "type": 22,
+      "level": 3
+     },
+     {
+      "type": 23,
+      "level": 3
+     },
+     {
+      "type": 2,
+      "level": 3
+     }
+    ],
+    "creatures": [
+     {
+      "type": 13,
+      "quantity": 300
+     },
+     {
+      "type": 83,
+      "quantity": 300
+     },
+     {
+      "type": 27,
+      "quantity": 300
+     },
+     {
+      "type": 41,
+      "quantity": 300
+     },
+     {
+      "type": 55,
+      "quantity": 300
+     },
+     {
+      "type": 131,
+      "quantity": 300
+     },
+     {
+      "type": 69,
+      "quantity": 300
+     }
+    ],
+    "artifacts": null,
+    "biography": "Release me for victory. Variant B: Super Level 36."
+   }
+  },
+  {
+   "key": "C",
+   "file": "prison-hero-C-super-artifacts.h3m",
+   "h3m_path": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/prison-hero/prison-hero-C-super-artifacts.h3m",
+   "md5": "e17c071747e7902c4b5dc92f96910528",
+   "bytes": 28417,
+   "title": "PRISON HERO C - Super Artifacts (8P RMG)",
+   "checks": {
+    "name": true,
+    "experience": true,
+    "primary_skills": true,
+    "secondary_skills": true,
+    "creatures": true,
+    "biography": true,
+    "coords_unchanged": true,
+    "template_idx_unchanged": true,
+    "basic_info_name": true,
+    "artifacts": true,
+    "only_target_object_changed": true,
+    "roundtrip_payload_identical": true
+   },
+   "all_ok": true,
+   "after_properties": {
+    "name": "The Relic Warlord",
+    "experience": 500000,
+    "primary_skills": {
+     "attack": 30,
+     "defense": 30,
+     "spell_power": 30,
+     "knowledge": 30
+    },
+    "secondary_skills": [
+     {
+      "type": 7,
+      "level": 3
+     },
+     {
+      "type": 17,
+      "level": 3
+     },
+     {
+      "type": 15,
+      "level": 3
+     },
+     {
+      "type": 16,
+      "level": 3
+     },
+     {
+      "type": 14,
+      "level": 3
+     },
+     {
+      "type": 22,
+      "level": 3
+     },
+     {
+      "type": 23,
+      "level": 3
+     },
+     {
+      "type": 2,
+      "level": 3
+     }
+    ],
+    "creatures": [
+     {
+      "type": 13,
+      "quantity": 300
+     },
+     {
+      "type": 83,
+      "quantity": 300
+     },
+     {
+      "type": 27,
+      "quantity": 300
+     },
+     {
+      "type": 41,
+      "quantity": 300
+     },
+     {
+      "type": 55,
+      "quantity": 300
+     },
+     {
+      "type": 131,
+      "quantity": 300
+     },
+     {
+      "type": 69,
+      "quantity": 300
+     }
+    ],
+    "artifacts": {
+     "equipped": {
+      "head": 36,
+      "shoulders": 130,
+      "neck": 33,
+      "right_hand": 35,
+      "left_hand": 17,
+      "torso": 132,
+      "right_ring": 94,
+      "left_ring": 95,
+      "feet": 98,
+      "misc1": 139,
+      "misc2": 140,
+      "misc3": 138,
+      "misc4": 59,
+      "war_machine1": -1,
+      "war_machine2": -1,
+      "war_machine3": -1,
+      "war_machine4": -1,
+      "spellbook": 0,
+      "misc5": 136
+     },
+     "backpack": [
+      129,
+      128,
+      135,
+      134,
+      130,
+      132,
+      35,
+      36,
+      17,
+      98,
+      94,
+      95
+     ]
+    },
+    "biography": "Release me for victory. Variant C: Super Artifacts."
+   }
+  }
+ ],
+ "source_md5_after": "101ab133dd10028432cab31835bb2170",
+ "source_unchanged": true
+}
