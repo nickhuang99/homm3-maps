@@ -1,0 +1,1201 @@
+{
+ "method": "feature transplant from 118-map sample (Desafio_Final/slstuyg/san guo zhi)",
+ "builds": [
+  {
+   "file": "XL-IMM-FT-01-freemix.h3m",
+   "md5": "9ff312c3432ed1563b36f561e8a7a3ea",
+   "bytes": 87196,
+   "title": "XL IMPOSSIBLE FT 01 - Meeting in Muzgob (features transplanted)",
+   "base": "XL-IMM-01-base-freemix.h3m",
+   "base_md5": "7deb3adf903e21d8032dd0d58143e9d4",
+   "checks": {
+    "ok": true,
+    "roundtrip_payload_identical": true
+   },
+   "added": {
+    "pandora": [
+     {
+      "coord": [
+       105,
+       24,
+       1
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        41,
+        5
+       ],
+       [
+        27,
+        6
+       ],
+       [
+        41,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       109,
+       29,
+       1
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        9,
+        5
+       ],
+       [
+        37,
+        5
+       ],
+       [
+        51,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       111,
+       33,
+       1
+      ],
+      "exp": 6000,
+      "gold": 3000,
+      "guard": [
+       [
+        25,
+        5
+       ],
+       [
+        25,
+        3
+       ]
+      ]
+     },
+     {
+      "coord": [
+       117,
+       33,
+       1
+      ],
+      "exp": 12000,
+      "gold": 6000,
+      "guard": [
+       [
+        79,
+        5
+       ],
+       [
+        65,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       121,
+       35,
+       1
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        93,
+        5
+       ],
+       [
+        103,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       126,
+       34,
+       1
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        37,
+        4
+       ],
+       [
+        51,
+        4
+       ]
+      ]
+     }
+    ],
+    "event": [
+     {
+      "coord": [
+       126,
+       41,
+       1
+      ],
+      "name": "Roadside offer",
+      "msg": "A travelling merchant leaves a purse of gold for whoever frees the road.",
+      "gold": 1500,
+      "exp": 0
+     },
+     {
+      "coord": [
+       129,
+       44,
+       1
+      ],
+      "name": "Old battlefield",
+      "msg": "Crates of ore and wood from the last war still lie here.",
+      "gold": 500,
+      "exp": 0
+     },
+     {
+      "coord": [
+       132,
+       47,
+       1
+      ],
+      "name": "Mercenaries' bargain",
+      "msg": "A band of free swords joins you for a share of the loot.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       69,
+       40,
+       1
+      ],
+      "name": "Scroll of the watchtower",
+      "msg": "The scout's notes teach a new spell.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       136,
+       49,
+       1
+      ],
+      "name": "Tactician's lesson",
+      "msg": "A retired general teaches the finer points of leadership.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       67,
+       44,
+       1
+      ],
+      "name": "Hidden shrine",
+      "msg": "The shrine grants a day's worth of experience to a worthy visitor.",
+      "gold": 0,
+      "exp": 4000
+     },
+     {
+      "coord": [
+       105,
+       22,
+       0
+      ],
+      "name": "Grail's echo",
+      "msg": "A tiny fragment of the old vaults - enough gold to buy a week.",
+      "gold": 2000,
+      "exp": 2000
+     },
+     {
+      "coord": [
+       140,
+       51,
+       1
+      ],
+      "name": "Pilgrim's blessing",
+      "msg": "The pilgrims bless your army before moving on.",
+      "gold": 0,
+      "exp": 0
+     }
+    ],
+    "sign": [
+     {
+      "coord": [
+       105,
+       28,
+       0
+      ],
+      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
+     },
+     {
+      "coord": [
+       65,
+       48,
+       1
+      ],
+      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
+     },
+     {
+      "coord": [
+       102,
+       19,
+       0
+      ],
+      "msg": "Veteran seers give quests; their rewards are worth the detour."
+     },
+     {
+      "coord": [
+       104,
+       15,
+       0
+      ],
+      "msg": "The underground can be reached through the gates. Do not go alone."
+     },
+     {
+      "coord": [
+       105,
+       34,
+       0
+      ],
+      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+     },
+     {
+      "coord": [
+       64,
+       53,
+       1
+      ],
+      "msg": "Every road lead somewhere: some to treasure, some to a fight. Pick wisely."
+     }
+    ],
+    "timed_events": [
+     {
+      "name": "Alliance stipend I",
+      "gold": 500,
+      "day": 6,
+      "repeat": 7
+     },
+     {
+      "name": "Alliance stipend II",
+      "gold": 500,
+      "day": 13,
+      "repeat": 7
+     },
+     {
+      "name": "War chest",
+      "gold": 2000,
+      "day": 27,
+      "repeat": 0
+     }
+    ],
+    "rumors": 3
+   }
+  },
+  {
+   "file": "XL-IMM-FT-01-ai2teams.h3m",
+   "md5": "ac84b3733c2f740bd2585b811b266b92",
+   "bytes": 87196,
+   "title": "XL IMPOSSIBLE FT 01 - Meeting in Muzgob (AI 2 teams, features)",
+   "base": "XL-IMM-01-ai2teams.h3m",
+   "base_md5": "210e3d314d460b64c8463481ee22cbc9",
+   "checks": {
+    "ok": true,
+    "roundtrip_payload_identical": true
+   },
+   "added": {
+    "pandora": [
+     {
+      "coord": [
+       105,
+       24,
+       1
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        41,
+        5
+       ],
+       [
+        27,
+        6
+       ],
+       [
+        41,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       109,
+       29,
+       1
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        9,
+        5
+       ],
+       [
+        37,
+        5
+       ],
+       [
+        51,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       111,
+       33,
+       1
+      ],
+      "exp": 6000,
+      "gold": 3000,
+      "guard": [
+       [
+        25,
+        5
+       ],
+       [
+        25,
+        3
+       ]
+      ]
+     },
+     {
+      "coord": [
+       117,
+       33,
+       1
+      ],
+      "exp": 12000,
+      "gold": 6000,
+      "guard": [
+       [
+        79,
+        5
+       ],
+       [
+        65,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       121,
+       35,
+       1
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        93,
+        5
+       ],
+       [
+        103,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       126,
+       34,
+       1
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        37,
+        4
+       ],
+       [
+        51,
+        4
+       ]
+      ]
+     }
+    ],
+    "event": [
+     {
+      "coord": [
+       126,
+       41,
+       1
+      ],
+      "name": "Roadside offer",
+      "msg": "A travelling merchant leaves a purse of gold for whoever frees the road.",
+      "gold": 1500,
+      "exp": 0
+     },
+     {
+      "coord": [
+       129,
+       44,
+       1
+      ],
+      "name": "Old battlefield",
+      "msg": "Crates of ore and wood from the last war still lie here.",
+      "gold": 500,
+      "exp": 0
+     },
+     {
+      "coord": [
+       132,
+       47,
+       1
+      ],
+      "name": "Mercenaries' bargain",
+      "msg": "A band of free swords joins you for a share of the loot.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       69,
+       40,
+       1
+      ],
+      "name": "Scroll of the watchtower",
+      "msg": "The scout's notes teach a new spell.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       136,
+       49,
+       1
+      ],
+      "name": "Tactician's lesson",
+      "msg": "A retired general teaches the finer points of leadership.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       67,
+       44,
+       1
+      ],
+      "name": "Hidden shrine",
+      "msg": "The shrine grants a day's worth of experience to a worthy visitor.",
+      "gold": 0,
+      "exp": 4000
+     },
+     {
+      "coord": [
+       105,
+       22,
+       0
+      ],
+      "name": "Grail's echo",
+      "msg": "A tiny fragment of the old vaults - enough gold to buy a week.",
+      "gold": 2000,
+      "exp": 2000
+     },
+     {
+      "coord": [
+       140,
+       51,
+       1
+      ],
+      "name": "Pilgrim's blessing",
+      "msg": "The pilgrims bless your army before moving on.",
+      "gold": 0,
+      "exp": 0
+     }
+    ],
+    "sign": [
+     {
+      "coord": [
+       105,
+       28,
+       0
+      ],
+      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
+     },
+     {
+      "coord": [
+       65,
+       48,
+       1
+      ],
+      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
+     },
+     {
+      "coord": [
+       102,
+       19,
+       0
+      ],
+      "msg": "Veteran seers give quests; their rewards are worth the detour."
+     },
+     {
+      "coord": [
+       104,
+       15,
+       0
+      ],
+      "msg": "The underground can be reached through the gates. Do not go alone."
+     },
+     {
+      "coord": [
+       105,
+       34,
+       0
+      ],
+      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+     },
+     {
+      "coord": [
+       64,
+       53,
+       1
+      ],
+      "msg": "Every road lead somewhere: some to treasure, some to a fight. Pick wisely."
+     }
+    ],
+    "timed_events": [
+     {
+      "name": "Alliance stipend I",
+      "gold": 500,
+      "day": 6,
+      "repeat": 7
+     },
+     {
+      "name": "Alliance stipend II",
+      "gold": 500,
+      "day": 13,
+      "repeat": 7
+     },
+     {
+      "name": "War chest",
+      "gold": 2000,
+      "day": 27,
+      "repeat": 0
+     }
+    ],
+    "rumors": 3
+   }
+  },
+  {
+   "file": "XL-IMM-FT-02-7v1.h3m",
+   "md5": "058e4b4c16a6e40d07a404b537cdfe2a",
+   "bytes": 66804,
+   "title": "XL IMPOSSIBLE FT 02 - Template 8XM12 (AI team vs human, features)",
+   "base": "XL-IMM-02-7v1.h3m",
+   "base_md5": "28cf0bcf3e7e99a32e5502bacfc8bd34",
+   "checks": {
+    "ok": true,
+    "roundtrip_payload_identical": true
+   },
+   "added": {
+    "pandora": [
+     {
+      "coord": [
+       84,
+       116,
+       0
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        41,
+        5
+       ],
+       [
+        27,
+        6
+       ],
+       [
+        41,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       79,
+       115,
+       0
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        9,
+        5
+       ],
+       [
+        37,
+        5
+       ],
+       [
+        51,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       82,
+       120,
+       0
+      ],
+      "exp": 6000,
+      "gold": 3000,
+      "guard": [
+       [
+        25,
+        5
+       ],
+       [
+        25,
+        3
+       ]
+      ]
+     },
+     {
+      "coord": [
+       76,
+       112,
+       0
+      ],
+      "exp": 12000,
+      "gold": 6000,
+      "guard": [
+       [
+        79,
+        5
+       ],
+       [
+        65,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       86,
+       126,
+       0
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        93,
+        5
+       ],
+       [
+        103,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       93,
+       122,
+       0
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        37,
+        4
+       ],
+       [
+        51,
+        4
+       ]
+      ]
+     }
+    ],
+    "event": [
+     {
+      "coord": [
+       82,
+       100,
+       0
+      ],
+      "name": "Roadside offer",
+      "msg": "A travelling merchant leaves a purse of gold for whoever frees the road.",
+      "gold": 1500,
+      "exp": 0
+     },
+     {
+      "coord": [
+       89,
+       129,
+       0
+      ],
+      "name": "Old battlefield",
+      "msg": "Crates of ore and wood from the last war still lie here.",
+      "gold": 500,
+      "exp": 0
+     },
+     {
+      "coord": [
+       84,
+       96,
+       0
+      ],
+      "name": "Mercenaries' bargain",
+      "msg": "A band of free swords joins you for a share of the loot.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       89,
+       97,
+       0
+      ],
+      "name": "Scroll of the watchtower",
+      "msg": "The scout's notes teach a new spell.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       74,
+       100,
+       0
+      ],
+      "name": "Tactician's lesson",
+      "msg": "A retired general teaches the finer points of leadership.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       77,
+       96,
+       0
+      ],
+      "name": "Hidden shrine",
+      "msg": "The shrine grants a day's worth of experience to a worthy visitor.",
+      "gold": 0,
+      "exp": 4000
+     },
+     {
+      "coord": [
+       84,
+       78,
+       0
+      ],
+      "name": "Grail's echo",
+      "msg": "A tiny fragment of the old vaults - enough gold to buy a week.",
+      "gold": 2000,
+      "exp": 2000
+     },
+     {
+      "coord": [
+       79,
+       82,
+       0
+      ],
+      "name": "Pilgrim's blessing",
+      "msg": "The pilgrims bless your army before moving on.",
+      "gold": 0,
+      "exp": 0
+     }
+    ],
+    "sign": [
+     {
+      "coord": [
+       67,
+       90,
+       0
+      ],
+      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
+     },
+     {
+      "coord": [
+       88,
+       76,
+       0
+      ],
+      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
+     },
+     {
+      "coord": [
+       71,
+       84,
+       0
+      ],
+      "msg": "Veteran seers give quests; their rewards are worth the detour."
+     },
+     {
+      "coord": [
+       75,
+       80,
+       0
+      ],
+      "msg": "The underground can be reached through the gates. Do not go alone."
+     },
+     {
+      "coord": [
+       99,
+       85,
+       0
+      ],
+      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+     },
+     {
+      "coord": [
+       109,
+       95,
+       0
+      ],
+      "msg": "Every road lead somewhere: some to treasure, some to a fight. Pick wisely."
+     }
+    ],
+    "timed_events": [
+     {
+      "name": "Alliance stipend I",
+      "gold": 500,
+      "day": 6,
+      "repeat": 7
+     },
+     {
+      "name": "Alliance stipend II",
+      "gold": 500,
+      "day": 13,
+      "repeat": 7
+     },
+     {
+      "name": "War chest",
+      "gold": 2000,
+      "day": 27,
+      "repeat": 0
+     }
+    ],
+    "rumors": 3
+   }
+  },
+  {
+   "file": "XL-IMM-FT-03-ai3teams.h3m",
+   "md5": "ed2bda50a6a18ab9c6302fb2f5817927",
+   "bytes": 62085,
+   "title": "XL IMPOSSIBLE FT 03 - Template Ring (3 AI teams, features)",
+   "base": "XL-IMM-03-ai3teams.h3m",
+   "base_md5": "5fb032d145441649b134cb5e21daec24",
+   "checks": {
+    "ok": true,
+    "roundtrip_payload_identical": true
+   },
+   "added": {
+    "pandora": [
+     {
+      "coord": [
+       84,
+       112,
+       0
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        41,
+        5
+       ],
+       [
+        27,
+        6
+       ],
+       [
+        41,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       89,
+       115,
+       0
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        9,
+        5
+       ],
+       [
+        37,
+        5
+       ],
+       [
+        51,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       84,
+       121,
+       0
+      ],
+      "exp": 6000,
+      "gold": 3000,
+      "guard": [
+       [
+        25,
+        5
+       ],
+       [
+        25,
+        3
+       ]
+      ]
+     },
+     {
+      "coord": [
+       94,
+       111,
+       0
+      ],
+      "exp": 12000,
+      "gold": 6000,
+      "guard": [
+       [
+        79,
+        5
+       ],
+       [
+        65,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       80,
+       104,
+       0
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        93,
+        5
+       ],
+       [
+        103,
+        5
+       ]
+      ]
+     },
+     {
+      "coord": [
+       84,
+       100,
+       0
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        37,
+        4
+       ],
+       [
+        51,
+        4
+       ]
+      ]
+     }
+    ],
+    "event": [
+     {
+      "coord": [
+       89,
+       101,
+       0
+      ],
+      "name": "Roadside offer",
+      "msg": "A travelling merchant leaves a purse of gold for whoever frees the road.",
+      "gold": 1500,
+      "exp": 0
+     },
+     {
+      "coord": [
+       93,
+       105,
+       0
+      ],
+      "name": "Old battlefield",
+      "msg": "Crates of ore and wood from the last war still lie here.",
+      "gold": 500,
+      "exp": 0
+     },
+     {
+      "coord": [
+       98,
+       109,
+       0
+      ],
+      "name": "Mercenaries' bargain",
+      "msg": "A band of free swords joins you for a share of the loot.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       78,
+       129,
+       0
+      ],
+      "name": "Scroll of the watchtower",
+      "msg": "The scout's notes teach a new spell.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       59,
+       114,
+       0
+      ],
+      "name": "Tactician's lesson",
+      "msg": "A retired general teaches the finer points of leadership.",
+      "gold": 0,
+      "exp": 0
+     },
+     {
+      "coord": [
+       64,
+       105,
+       0
+      ],
+      "name": "Hidden shrine",
+      "msg": "The shrine grants a day's worth of experience to a worthy visitor.",
+      "gold": 0,
+      "exp": 4000
+     },
+     {
+      "coord": [
+       67,
+       102,
+       0
+      ],
+      "name": "Grail's echo",
+      "msg": "A tiny fragment of the old vaults - enough gold to buy a week.",
+      "gold": 2000,
+      "exp": 2000
+     },
+     {
+      "coord": [
+       60,
+       108,
+       0
+      ],
+      "name": "Pilgrim's blessing",
+      "msg": "The pilgrims bless your army before moving on.",
+      "gold": 0,
+      "exp": 0
+     }
+    ],
+    "sign": [
+     {
+      "coord": [
+       58,
+       104,
+       0
+      ],
+      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
+     },
+     {
+      "coord": [
+       65,
+       127,
+       0
+      ],
+      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
+     },
+     {
+      "coord": [
+       72,
+       86,
+       0
+      ],
+      "msg": "Veteran seers give quests; their rewards are worth the detour."
+     },
+     {
+      "coord": [
+       61,
+       129,
+       0
+      ],
+      "msg": "The underground can be reached through the gates. Do not go alone."
+     },
+     {
+      "coord": [
+       69,
+       138,
+       0
+      ],
+      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+     },
+     {
+      "coord": [
+       63,
+       134,
+       0
+      ],
+      "msg": "Every road lead somewhere: some to treasure, some to a fight. Pick wisely."
+     }
+    ],
+    "timed_events": [
+     {
+      "name": "Alliance stipend I",
+      "gold": 500,
+      "day": 6,
+      "repeat": 7
+     },
+     {
+      "name": "Alliance stipend II",
+      "gold": 500,
+      "day": 13,
+      "repeat": 7
+     },
+     {
+      "name": "War chest",
+      "gold": 2000,
+      "day": 27,
+      "repeat": 0
+     }
+    ],
+    "rumors": 3
+   }
+  }
+ ]
+}
