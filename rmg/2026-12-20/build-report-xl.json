@@ -1,0 +1,484 @@
+{
+ "builds": [
+  {
+   "file": "XL-IMM-01-base-freemix.h3m",
+   "h3m_path": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/xl-impossible/XL-IMM-01-base-freemix.h3m",
+   "md5": "7deb3adf903e21d8032dd0d58143e9d4",
+   "bytes": 85791,
+   "title": "XL IMPOSSIBLE 01 - Meeting in Muzgob (free-for-all)",
+   "base": "rmg-xl-8p-01.h3m",
+   "base_md5": "4fbbcd22a219161a351e36ac7acab7f2",
+   "teams": {
+    "num_teams": 0
+   },
+   "pandora_total": 38,
+   "pandora_touched": [
+    {
+     "object_index": 5360,
+     "coord": {
+      "x": 99,
+      "y": 21,
+      "z": 1
+     },
+     "exp": 50000,
+     "gold": 10000,
+     "creatures": {
+      "type": 13,
+      "quantity": 4
+     },
+     "artifacts": [
+      36
+     ]
+    },
+    {
+     "object_index": 5282,
+     "coord": {
+      "x": 97,
+      "y": 40,
+      "z": 1
+     },
+     "exp": 20000,
+     "gold": 10000,
+     "creatures": null,
+     "artifacts": []
+    },
+    {
+     "object_index": 6419,
+     "coord": {
+      "x": 108,
+      "y": 66,
+      "z": 1
+     },
+     "exp": 20000,
+     "gold": 10000,
+     "creatures": null,
+     "artifacts": []
+    }
+   ],
+   "human_start": {
+    "hero": "Arlach",
+    "type": 81,
+    "experience": 34500,
+    "primary": {
+     "attack": 12,
+     "defense": 12,
+     "spell_power": 12,
+     "knowledge": 12
+    },
+    "artifacts_equipped": {
+     "head": 36,
+     "neck": 33,
+     "right_hand": 35,
+     "left_hand": 34,
+     "torso": 31,
+     "feet": 32,
+     "shoulders": 130,
+     "right_ring": 94,
+     "left_ring": 95
+    },
+    "troops": [
+     [
+      13,
+      4
+     ]
+    ]
+   },
+   "changed_objects": [
+    3777,
+    3837,
+    3917,
+    3979,
+    3996,
+    4077,
+    4320,
+    4369,
+    4415,
+    4464,
+    4468,
+    4519,
+    4530,
+    4558,
+    4596,
+    4605,
+    4613,
+    4655,
+    4689,
+    4691,
+    4704,
+    5282,
+    5360,
+    5614,
+    5841,
+    5877,
+    5916,
+    6187,
+    6201,
+    6212,
+    6327,
+    6349,
+    6351,
+    6366,
+    6380,
+    6393,
+    6419,
+    6421
+   ],
+   "checks": {
+    "ok": true,
+    "roundtrip_payload_identical": true
+   }
+  },
+  {
+   "file": "XL-IMM-01-ai2teams.h3m",
+   "h3m_path": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/xl-impossible/XL-IMM-01-ai2teams.h3m",
+   "md5": "210e3d314d460b64c8463481ee22cbc9",
+   "bytes": 85797,
+   "title": "XL IMPOSSIBLE 01 - Meeting in Muzgob (AI 2 teams vs human)",
+   "base": "rmg-xl-8p-01.h3m",
+   "base_md5": "4fbbcd22a219161a351e36ac7acab7f2",
+   "teams": {
+    "num_teams": 3,
+    "team_for_player": {
+     "red": 0,
+     "blue": 1,
+     "tan": 2,
+     "green": 1,
+     "orange": 2,
+     "purple": 1,
+     "teal": 2,
+     "pink": 1
+    }
+   },
+   "pandora_total": 38,
+   "pandora_touched": [
+    {
+     "object_index": 5360,
+     "coord": {
+      "x": 99,
+      "y": 21,
+      "z": 1
+     },
+     "exp": 50000,
+     "gold": 10000,
+     "creatures": {
+      "type": 13,
+      "quantity": 4
+     },
+     "artifacts": [
+      36
+     ]
+    },
+    {
+     "object_index": 5282,
+     "coord": {
+      "x": 97,
+      "y": 40,
+      "z": 1
+     },
+     "exp": 20000,
+     "gold": 10000,
+     "creatures": null,
+     "artifacts": []
+    },
+    {
+     "object_index": 6419,
+     "coord": {
+      "x": 108,
+      "y": 66,
+      "z": 1
+     },
+     "exp": 20000,
+     "gold": 10000,
+     "creatures": null,
+     "artifacts": []
+    }
+   ],
+   "human_start": {
+    "hero": "Arlach",
+    "type": 81,
+    "experience": 34500,
+    "primary": {
+     "attack": 12,
+     "defense": 12,
+     "spell_power": 12,
+     "knowledge": 12
+    },
+    "artifacts_equipped": {
+     "head": 36,
+     "neck": 33,
+     "right_hand": 35,
+     "left_hand": 34,
+     "torso": 31,
+     "feet": 32,
+     "shoulders": 130,
+     "right_ring": 94,
+     "left_ring": 95
+    },
+    "troops": [
+     [
+      13,
+      4
+     ]
+    ]
+   },
+   "changed_objects": [
+    3777,
+    3837,
+    3917,
+    3979,
+    3996,
+    4077,
+    4320,
+    4369,
+    4415,
+    4464,
+    4468,
+    4519,
+    4530,
+    4558,
+    4596,
+    4605,
+    4613,
+    4655,
+    4689,
+    4691,
+    4704,
+    5282,
+    5360,
+    5614,
+    5841,
+    5877,
+    5916,
+    6187,
+    6201,
+    6212,
+    6327,
+    6349,
+    6351,
+    6366,
+    6380,
+    6393,
+    6419,
+    6421
+   ],
+   "checks": {
+    "ok": true,
+    "roundtrip_payload_identical": true
+   }
+  },
+  {
+   "file": "XL-IMM-02-7v1.h3m",
+   "h3m_path": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/xl-impossible/XL-IMM-02-7v1.h3m",
+   "md5": "28cf0bcf3e7e99a32e5502bacfc8bd34",
+   "bytes": 65346,
+   "title": "XL IMPOSSIBLE 02 - Template 8XM12 (AI team vs human)",
+   "base": "rmg-xl-a.h3m",
+   "base_md5": "dfee3653f19ae890c8eb3e577e851321",
+   "teams": {
+    "num_teams": 2,
+    "team_for_player": {
+     "red": 0,
+     "blue": 1,
+     "tan": 1,
+     "green": 1,
+     "orange": 1,
+     "purple": 1,
+     "teal": 1,
+     "pink": 1
+    }
+   },
+   "pandora_total": 8,
+   "pandora_touched": [
+    {
+     "object_index": 2332,
+     "coord": {
+      "x": 89,
+      "y": 101,
+      "z": 0
+     },
+     "exp": 50000,
+     "gold": 10000,
+     "creatures": {
+      "type": 13,
+      "quantity": 4
+     },
+     "artifacts": [
+      36
+     ]
+    },
+    {
+     "object_index": 2233,
+     "coord": {
+      "x": 121,
+      "y": 99,
+      "z": 0
+     },
+     "exp": 20000,
+     "gold": 10000,
+     "creatures": null,
+     "artifacts": []
+    },
+    {
+     "object_index": 2365,
+     "coord": {
+      "x": 63,
+      "y": 77,
+      "z": 0
+     },
+     "exp": 20000,
+     "gold": 10000,
+     "creatures": null,
+     "artifacts": []
+    }
+   ],
+   "human_start": {
+    "hero": "Bron",
+    "type": 112,
+    "experience": 34500,
+    "primary": {
+     "attack": 12,
+     "defense": 12,
+     "spell_power": 12,
+     "knowledge": 12
+    },
+    "artifacts_equipped": {
+     "head": 36,
+     "neck": 33,
+     "right_hand": 35,
+     "left_hand": 34,
+     "torso": 31,
+     "feet": 32,
+     "shoulders": 130,
+     "right_ring": 94,
+     "left_ring": 95
+    },
+    "troops": [
+     [
+      13,
+      4
+     ]
+    ]
+   },
+   "changed_objects": [
+    2233,
+    2311,
+    2332,
+    2365,
+    2425,
+    2429,
+    2873,
+    2960
+   ],
+   "checks": {
+    "ok": true,
+    "roundtrip_payload_identical": true
+   }
+  },
+  {
+   "file": "XL-IMM-03-ai3teams.h3m",
+   "h3m_path": "/home/nick/workspace/h3m-i18n/agentA-workspace/2026-12-19-rmg/xl-impossible/XL-IMM-03-ai3teams.h3m",
+   "md5": "5fb032d145441649b134cb5e21daec24",
+   "bytes": 60652,
+   "title": "XL IMPOSSIBLE 03 - Template Ring (3 AI teams vs human)",
+   "base": "rmg-xl-b.h3m",
+   "base_md5": "e050094b630e150d7cda8d0ee5d8fc1f",
+   "teams": {
+    "num_teams": 4,
+    "team_for_player": {
+     "red": 0,
+     "blue": 1,
+     "tan": 2,
+     "green": 3,
+     "orange": 1,
+     "purple": 2,
+     "teal": 3,
+     "pink": 1
+    }
+   },
+   "pandora_total": 5,
+   "pandora_touched": [
+    {
+     "object_index": 1531,
+     "coord": {
+      "x": 73,
+      "y": 122,
+      "z": 0
+     },
+     "exp": 50000,
+     "gold": 10000,
+     "creatures": {
+      "type": 13,
+      "quantity": 4
+     },
+     "artifacts": [
+      36
+     ]
+    },
+    {
+     "object_index": 1605,
+     "coord": {
+      "x": 31,
+      "y": 87,
+      "z": 0
+     },
+     "exp": 20000,
+     "gold": 10000,
+     "creatures": null,
+     "artifacts": []
+    },
+    {
+     "object_index": 2142,
+     "coord": {
+      "x": 41,
+      "y": 109,
+      "z": 1
+     },
+     "exp": 20000,
+     "gold": 10000,
+     "creatures": null,
+     "artifacts": []
+    }
+   ],
+   "human_start": {
+    "hero": "Mephala",
+    "type": 16,
+    "experience": 34500,
+    "primary": {
+     "attack": 12,
+     "defense": 12,
+     "spell_power": 12,
+     "knowledge": 12
+    },
+    "artifacts_equipped": {
+     "head": 36,
+     "neck": 33,
+     "right_hand": 35,
+     "left_hand": 34,
+     "torso": 31,
+     "feet": 32,
+     "shoulders": 130,
+     "right_ring": 94,
+     "left_ring": 95
+    },
+    "troops": [
+     [
+      13,
+      4
+     ]
+    ]
+   },
+   "changed_objects": [
+    1531,
+    1605,
+    2142,
+    2238,
+    2317
+   ],
+   "checks": {
+    "ok": true,
+    "roundtrip_payload_identical": true
+   }
+  }
+ ],
+ "bases_unchanged": true
+}

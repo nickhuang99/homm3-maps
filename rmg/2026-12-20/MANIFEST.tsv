@@ -1,0 +1,5 @@
+file	key	bytes	md5	base	scenario	note
+XL-IMM-01-base-freemix.h3m	XL-IMM-01-base-freemix	85791	7deb3adf903e21d8032dd0d58143e9d4	rmg-xl-8p-01.h3m	XL IMPOSSIBLE 01 - Meeting in Muzgob (free-for-all)	XL 144x144 diff=Impossible human=Arlach; teams=0; pandora_touched=3
+XL-IMM-01-ai2teams.h3m	XL-IMM-01-ai2teams	85797	210e3d314d460b64c8463481ee22cbc9	rmg-xl-8p-01.h3m	XL IMPOSSIBLE 01 - Meeting in Muzgob (AI 2 teams vs human)	XL 144x144 diff=Impossible human=Arlach; teams=3; pandora_touched=3
+XL-IMM-02-7v1.h3m	XL-IMM-02-7v1	65346	28cf0bcf3e7e99a32e5502bacfc8bd34	rmg-xl-a.h3m	XL IMPOSSIBLE 02 - Template 8XM12 (AI team vs human)	XL 144x144 diff=Impossible human=Bron; teams=2; pandora_touched=3
+XL-IMM-03-ai3teams.h3m	XL-IMM-03-ai3teams	60652	5fb032d145441649b134cb5e21daec24	rmg-xl-b.h3m	XL IMPOSSIBLE 03 - Template Ring (3 AI teams vs human)	XL 144x144 diff=Impossible human=Mephala; teams=4; pandora_touched=3
