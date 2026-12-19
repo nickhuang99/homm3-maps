@@ -3,8 +3,8 @@
  "builds": [
   {
    "file": "XL-IMM-FT-01-freemix.h3m",
-   "md5": "9ff312c3432ed1563b36f561e8a7a3ea",
-   "bytes": 87196,
+   "md5": "35189c4b29f946564a91fe1999bf2251",
+   "bytes": 87197,
    "title": "XL IMPOSSIBLE FT 01 - Meeting in Muzgob (features transplanted)",
    "base": "XL-IMM-01-base-freemix.h3m",
    "base_md5": "7deb3adf903e21d8032dd0d58143e9d4",
@@ -16,8 +16,8 @@
     "pandora": [
      {
       "coord": [
-       105,
-       24,
+       109,
+       29,
        1
       ],
       "exp": 8000,
@@ -39,8 +39,8 @@
      },
      {
       "coord": [
-       109,
-       29,
+       111,
+       33,
        1
       ],
       "exp": 10000,
@@ -62,7 +62,7 @@
      },
      {
       "coord": [
-       111,
+       117,
        33,
        1
       ],
@@ -81,8 +81,8 @@
      },
      {
       "coord": [
-       117,
-       33,
+       121,
+       35,
        1
       ],
       "exp": 12000,
@@ -100,8 +100,8 @@
      },
      {
       "coord": [
-       121,
-       35,
+       126,
+       34,
        1
       ],
       "exp": 10000,
@@ -120,7 +120,7 @@
      {
       "coord": [
        126,
-       34,
+       41,
        1
       ],
       "exp": 8000,
@@ -140,8 +140,8 @@
     "event": [
      {
       "coord": [
-       126,
-       41,
+       129,
+       44,
        1
       ],
       "name": "Roadside offer",
@@ -151,8 +151,8 @@
      },
      {
       "coord": [
-       129,
-       44,
+       132,
+       47,
        1
       ],
       "name": "Old battlefield",
@@ -162,8 +162,8 @@
      },
      {
       "coord": [
-       132,
-       47,
+       69,
+       40,
        1
       ],
       "name": "Mercenaries' bargain",
@@ -173,8 +173,8 @@
      },
      {
       "coord": [
-       69,
-       40,
+       136,
+       49,
        1
       ],
       "name": "Scroll of the watchtower",
@@ -184,8 +184,8 @@
      },
      {
       "coord": [
-       136,
-       49,
+       67,
+       44,
        1
       ],
       "name": "Tactician's lesson",
@@ -195,9 +195,9 @@
      },
      {
       "coord": [
-       67,
-       44,
-       1
+       105,
+       22,
+       0
       ],
       "name": "Hidden shrine",
       "msg": "The shrine grants a day's worth of experience to a worthy visitor.",
@@ -206,9 +206,9 @@
      },
      {
       "coord": [
-       105,
-       22,
-       0
+       140,
+       51,
+       1
       ],
       "name": "Grail's echo",
       "msg": "A tiny fragment of the old vaults - enough gold to buy a week.",
@@ -217,9 +217,9 @@
      },
      {
       "coord": [
-       140,
-       51,
-       1
+       105,
+       28,
+       0
       ],
       "name": "Pilgrim's blessing",
       "msg": "The pilgrims bless your army before moving on.",
@@ -230,19 +230,11 @@
     "sign": [
      {
       "coord": [
-       105,
-       28,
-       0
-      ],
-      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
-     },
-     {
-      "coord": [
        65,
        48,
        1
       ],
-      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
+      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
      },
      {
       "coord": [
@@ -250,7 +242,7 @@
        19,
        0
       ],
-      "msg": "Veteran seers give quests; their rewards are worth the detour."
+      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
      },
      {
       "coord": [
@@ -258,7 +250,7 @@
        15,
        0
       ],
-      "msg": "The underground can be reached through the gates. Do not go alone."
+      "msg": "Veteran seers give quests; their rewards are worth the detour."
      },
      {
       "coord": [
@@ -266,12 +258,20 @@
        34,
        0
       ],
-      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+      "msg": "The underground can be reached through the gates. Do not go alone."
      },
      {
       "coord": [
        64,
        53,
+       1
+      ],
+      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+     },
+     {
+      "coord": [
+       32,
+       26,
        1
       ],
       "msg": "Every road lead somewhere: some to treasure, some to a fight. Pick wisely."
@@ -302,8 +302,8 @@
   },
   {
    "file": "XL-IMM-FT-01-ai2teams.h3m",
-   "md5": "ac84b3733c2f740bd2585b811b266b92",
-   "bytes": 87196,
+   "md5": "64beba3649e469b497d2f830e4c8efc9",
+   "bytes": 87197,
    "title": "XL IMPOSSIBLE FT 01 - Meeting in Muzgob (AI 2 teams, features)",
    "base": "XL-IMM-01-ai2teams.h3m",
    "base_md5": "210e3d314d460b64c8463481ee22cbc9",
@@ -315,8 +315,8 @@
     "pandora": [
      {
       "coord": [
-       105,
-       24,
+       109,
+       29,
        1
       ],
       "exp": 8000,
@@ -338,8 +338,8 @@
      },
      {
       "coord": [
-       109,
-       29,
+       111,
+       33,
        1
       ],
       "exp": 10000,
@@ -361,7 +361,7 @@
      },
      {
       "coord": [
-       111,
+       117,
        33,
        1
       ],
@@ -380,8 +380,8 @@
      },
      {
       "coord": [
-       117,
-       33,
+       121,
+       35,
        1
       ],
       "exp": 12000,
@@ -399,8 +399,8 @@
      },
      {
       "coord": [
-       121,
-       35,
+       126,
+       34,
        1
       ],
       "exp": 10000,
@@ -419,7 +419,7 @@
      {
       "coord": [
        126,
-       34,
+       41,
        1
       ],
       "exp": 8000,
@@ -439,8 +439,8 @@
     "event": [
      {
       "coord": [
-       126,
-       41,
+       129,
+       44,
        1
       ],
       "name": "Roadside offer",
@@ -450,8 +450,8 @@
      },
      {
       "coord": [
-       129,
-       44,
+       132,
+       47,
        1
       ],
       "name": "Old battlefield",
@@ -461,8 +461,8 @@
      },
      {
       "coord": [
-       132,
-       47,
+       69,
+       40,
        1
       ],
       "name": "Mercenaries' bargain",
@@ -472,8 +472,8 @@
      },
      {
       "coord": [
-       69,
-       40,
+       136,
+       49,
        1
       ],
       "name": "Scroll of the watchtower",
@@ -483,8 +483,8 @@
      },
      {
       "coord": [
-       136,
-       49,
+       67,
+       44,
        1
       ],
       "name": "Tactician's lesson",
@@ -494,9 +494,9 @@
      },
      {
       "coord": [
-       67,
-       44,
-       1
+       105,
+       22,
+       0
       ],
       "name": "Hidden shrine",
       "msg": "The shrine grants a day's worth of experience to a worthy visitor.",
@@ -505,9 +505,9 @@
      },
      {
       "coord": [
-       105,
-       22,
-       0
+       140,
+       51,
+       1
       ],
       "name": "Grail's echo",
       "msg": "A tiny fragment of the old vaults - enough gold to buy a week.",
@@ -516,9 +516,9 @@
      },
      {
       "coord": [
-       140,
-       51,
-       1
+       105,
+       28,
+       0
       ],
       "name": "Pilgrim's blessing",
       "msg": "The pilgrims bless your army before moving on.",
@@ -529,19 +529,11 @@
     "sign": [
      {
       "coord": [
-       105,
-       28,
-       0
-      ],
-      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
-     },
-     {
-      "coord": [
        65,
        48,
        1
       ],
-      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
+      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
      },
      {
       "coord": [
@@ -549,7 +541,7 @@
        19,
        0
       ],
-      "msg": "Veteran seers give quests; their rewards are worth the detour."
+      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
      },
      {
       "coord": [
@@ -557,7 +549,7 @@
        15,
        0
       ],
-      "msg": "The underground can be reached through the gates. Do not go alone."
+      "msg": "Veteran seers give quests; their rewards are worth the detour."
      },
      {
       "coord": [
@@ -565,12 +557,20 @@
        34,
        0
       ],
-      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+      "msg": "The underground can be reached through the gates. Do not go alone."
      },
      {
       "coord": [
        64,
        53,
+       1
+      ],
+      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+     },
+     {
+      "coord": [
+       32,
+       26,
        1
       ],
       "msg": "Every road lead somewhere: some to treasure, some to a fight. Pick wisely."
@@ -601,8 +601,8 @@
   },
   {
    "file": "XL-IMM-FT-02-7v1.h3m",
-   "md5": "058e4b4c16a6e40d07a404b537cdfe2a",
-   "bytes": 66804,
+   "md5": "1bc33bfd12af1de49fda5597953c8029",
+   "bytes": 66805,
    "title": "XL IMPOSSIBLE FT 02 - Template 8XM12 (AI team vs human, features)",
    "base": "XL-IMM-02-7v1.h3m",
    "base_md5": "28cf0bcf3e7e99a32e5502bacfc8bd34",
@@ -614,8 +614,8 @@
     "pandora": [
      {
       "coord": [
-       84,
-       116,
+       82,
+       119,
        0
       ],
       "exp": 8000,
@@ -660,8 +660,8 @@
      },
      {
       "coord": [
-       82,
-       120,
+       76,
+       112,
        0
       ],
       "exp": 6000,
@@ -679,8 +679,8 @@
      },
      {
       "coord": [
-       76,
-       112,
+       86,
+       126,
        0
       ],
       "exp": 12000,
@@ -698,8 +698,8 @@
      },
      {
       "coord": [
-       86,
-       126,
+       93,
+       122,
        0
       ],
       "exp": 10000,
@@ -717,8 +717,8 @@
      },
      {
       "coord": [
-       93,
-       122,
+       82,
+       100,
        0
       ],
       "exp": 8000,
@@ -738,8 +738,8 @@
     "event": [
      {
       "coord": [
-       82,
-       100,
+       89,
+       129,
        0
       ],
       "name": "Roadside offer",
@@ -749,8 +749,8 @@
      },
      {
       "coord": [
-       89,
-       129,
+       84,
+       96,
        0
       ],
       "name": "Old battlefield",
@@ -760,8 +760,8 @@
      },
      {
       "coord": [
-       84,
-       96,
+       89,
+       97,
        0
       ],
       "name": "Mercenaries' bargain",
@@ -771,8 +771,8 @@
      },
      {
       "coord": [
-       89,
-       97,
+       74,
+       100,
        0
       ],
       "name": "Scroll of the watchtower",
@@ -782,8 +782,8 @@
      },
      {
       "coord": [
-       74,
-       100,
+       77,
+       96,
        0
       ],
       "name": "Tactician's lesson",
@@ -793,8 +793,8 @@
      },
      {
       "coord": [
-       77,
-       96,
+       84,
+       78,
        0
       ],
       "name": "Hidden shrine",
@@ -804,8 +804,8 @@
      },
      {
       "coord": [
-       84,
-       78,
+       79,
+       82,
        0
       ],
       "name": "Grail's echo",
@@ -815,8 +815,8 @@
      },
      {
       "coord": [
-       79,
-       82,
+       67,
+       90,
        0
       ],
       "name": "Pilgrim's blessing",
@@ -828,19 +828,11 @@
     "sign": [
      {
       "coord": [
-       67,
-       90,
-       0
-      ],
-      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
-     },
-     {
-      "coord": [
        88,
        76,
        0
       ],
-      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
+      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
      },
      {
       "coord": [
@@ -848,7 +840,7 @@
        84,
        0
       ],
-      "msg": "Veteran seers give quests; their rewards are worth the detour."
+      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
      },
      {
       "coord": [
@@ -856,7 +848,7 @@
        80,
        0
       ],
-      "msg": "The underground can be reached through the gates. Do not go alone."
+      "msg": "Veteran seers give quests; their rewards are worth the detour."
      },
      {
       "coord": [
@@ -864,12 +856,20 @@
        85,
        0
       ],
+      "msg": "The underground can be reached through the gates. Do not go alone."
+     },
+     {
+      "coord": [
+       96,
+       80,
+       0
+      ],
       "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
      },
      {
       "coord": [
-       109,
-       95,
+       104,
+       88,
        0
       ],
       "msg": "Every road lead somewhere: some to treasure, some to a fight. Pick wisely."
@@ -900,8 +900,8 @@
   },
   {
    "file": "XL-IMM-FT-03-ai3teams.h3m",
-   "md5": "ed2bda50a6a18ab9c6302fb2f5817927",
-   "bytes": 62085,
+   "md5": "8b058a213bbb94457f5fc4573d690429",
+   "bytes": 62088,
    "title": "XL IMPOSSIBLE FT 03 - Template Ring (3 AI teams, features)",
    "base": "XL-IMM-03-ai3teams.h3m",
    "base_md5": "5fb032d145441649b134cb5e21daec24",
@@ -913,8 +913,8 @@
     "pandora": [
      {
       "coord": [
-       84,
-       112,
+       89,
+       115,
        0
       ],
       "exp": 8000,
@@ -936,8 +936,8 @@
      },
      {
       "coord": [
-       89,
-       115,
+       84,
+       121,
        0
       ],
       "exp": 10000,
@@ -959,8 +959,8 @@
      },
      {
       "coord": [
-       84,
-       121,
+       94,
+       111,
        0
       ],
       "exp": 6000,
@@ -978,8 +978,8 @@
      },
      {
       "coord": [
-       94,
-       111,
+       80,
+       104,
        0
       ],
       "exp": 12000,
@@ -997,8 +997,8 @@
      },
      {
       "coord": [
-       80,
-       104,
+       84,
+       100,
        0
       ],
       "exp": 10000,
@@ -1016,8 +1016,8 @@
      },
      {
       "coord": [
-       84,
-       100,
+       89,
+       101,
        0
       ],
       "exp": 8000,
@@ -1037,8 +1037,8 @@
     "event": [
      {
       "coord": [
-       89,
-       101,
+       93,
+       105,
        0
       ],
       "name": "Roadside offer",
@@ -1048,8 +1048,8 @@
      },
      {
       "coord": [
-       93,
-       105,
+       98,
+       109,
        0
       ],
       "name": "Old battlefield",
@@ -1059,8 +1059,8 @@
      },
      {
       "coord": [
-       98,
-       109,
+       78,
+       129,
        0
       ],
       "name": "Mercenaries' bargain",
@@ -1070,8 +1070,8 @@
      },
      {
       "coord": [
-       78,
-       129,
+       59,
+       114,
        0
       ],
       "name": "Scroll of the watchtower",
@@ -1081,8 +1081,8 @@
      },
      {
       "coord": [
-       59,
-       114,
+       64,
+       105,
        0
       ],
       "name": "Tactician's lesson",
@@ -1092,8 +1092,8 @@
      },
      {
       "coord": [
-       64,
-       105,
+       67,
+       102,
        0
       ],
       "name": "Hidden shrine",
@@ -1103,8 +1103,8 @@
      },
      {
       "coord": [
-       67,
-       102,
+       60,
+       108,
        0
       ],
       "name": "Grail's echo",
@@ -1114,8 +1114,8 @@
      },
      {
       "coord": [
-       60,
-       108,
+       65,
+       127,
        0
       ],
       "name": "Pilgrim's blessing",
@@ -1127,27 +1127,11 @@
     "sign": [
      {
       "coord": [
-       58,
-       104,
-       0
-      ],
-      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
-     },
-     {
-      "coord": [
-       65,
-       127,
-       0
-      ],
-      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
-     },
-     {
-      "coord": [
        72,
        86,
        0
       ],
-      "msg": "Veteran seers give quests; their rewards are worth the detour."
+      "msg": "Red's town lies to the north-west. Weekly stipends arrive from the old allies - check your a"
      },
      {
       "coord": [
@@ -1155,7 +1139,7 @@
        129,
        0
       ],
-      "msg": "The underground can be reached through the gates. Do not go alone."
+      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
      },
      {
       "coord": [
@@ -1163,12 +1147,28 @@
        138,
        0
       ],
-      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+      "msg": "Veteran seers give quests; their rewards are worth the detour."
      },
      {
       "coord": [
        63,
        134,
+       0
+      ],
+      "msg": "The underground can be reached through the gates. Do not go alone."
+     },
+     {
+      "coord": [
+       67,
+       83,
+       0
+      ],
+      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+     },
+     {
+      "coord": [
+       50,
+       96,
        0
       ],
       "msg": "Every road lead somewhere: some to treasure, some to a fight. Pick wisely."

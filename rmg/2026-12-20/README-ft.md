@@ -27,12 +27,24 @@ Deep reads: `Desafio_Final` (EVENT template AVZevnt0.def, guardian stacks, msg),
 
 ## 2. What was transplanted (4 maps, on the 4 XL-IMM bases of 2026-12-20)
 
-| new file | base (md5) | md5 | bytes |
+| new file (v2) | base | md5 | bytes |
 |---|---|---|---|
-| XL-IMM-FT-01-freemix.h3m | XL-IMM-01-base-freemix.h3m | 9ff312c3432ed1563b36f561e8a7a3ea | 87196 |
-| XL-IMM-FT-01-ai2teams.h3m | XL-IMM-01-ai2teams.h3m | ac84b3733c2f740bd2585b811b266b92 | 87196 |
-| XL-IMM-FT-02-7v1.h3m | XL-IMM-02-7v1.h3m | 058e4b4c16a6e40d07a404b537cdfe2a | 66804 |
-| XL-IMM-FT-03-ai3teams.h3m | XL-IMM-03-ai3teams.h3m | ed2bda50a6a18ab9c6302fb2f5817927 | 62085 |
+| XL-IMM-FT-01-freemix.h3m | XL-IMM-01-base-freemix.h3m | 35189c4b29f946564a91fe1999bf2251 | 87197 |
+| XL-IMM-FT-01-ai2teams.h3m | XL-IMM-01-ai2teams.h3m | 64beba3649e469b497d2f830e4c8efc9 | 87197 |
+| XL-IMM-FT-02-7v1.h3m | XL-IMM-02-7v1.h3m | 1bc33bfd12af1de49fda5597953c8029 | 66805 |
+| XL-IMM-FT-03-ai3teams.h3m | XL-IMM-03-ai3teams.h3m | 8b058a213bbb94457f5fc4573d690429 | 62088 |
+
+**v1 → v2 (operator crash 2026-12-19 10:55, `Map file = rmg-ft-03-ai3teams.h3m`)**:
+v1 placed one guarded Pandora box on a player's `players.<color>.main_town.coordinates`
+tile (that coordinate is the town's tile — the TOWN OBJECT sits one tile over, so the
+occupancy map missed it). The game crashed at map START (BEGIN → crash, Address
+0x005C17D9 read 0x00000005, HD_CRASH_LOG.txt 10:55) for XL-IMM-FT-03, and the same
+collision existed in all 4 v1 maps (red main_town tile). v2 adds `main_town`
+coordinates (dilated ±1) to the occupancy map in `candidates()`; rebuilt all 4; now
+no object shares any player's main_town tile. v1 broken files kept in
+`/home/nick/workspace/h3m-i18n/crash-20261219-ft-towntile/*.broken`.
+v2 verified by START-stage gate (gate_start_batch.py, gate97/:97): list NO_CRASH and
+BEGIN → in-game map, no crash log, 4/4 (`gate-start-result.json`).
 
 Per map, added on top of the existing XL-IMPOSSIBLE kit (difficulty 4, red=human buffed hero,
 3 boosted Pandora boxes, teams):
