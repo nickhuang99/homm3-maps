@@ -1,5 +1,8 @@
 # Heroes of Might and Magic III — 中文地图共享库
 
+> 本项目由 [gopi](https://github.com/nickhuang99/gopi) 开发 —— 单文件 Go 二进制 coding agent：任务记为账本一行，worker 在自己的 clone 里跑完并自合并，经验入记忆。
+
+
 这是一个《英雄无敌3》(HoMM3) 玩家地图合集。收集、整理和翻译的目的是方便中文玩家使用，并分享给同样在玩这个游戏的玩家。
 
 ## 内容
